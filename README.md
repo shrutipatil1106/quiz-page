@@ -1,5 +1,5 @@
 # quiz-page
-#This project is a simple quiz application built using HTML, CSS, and JavaScript. It presents multiple-choice questions to the user, allows them to select answers by clicking buttons, and automatically moves to the next question. At the end of the quiz, the total score is displayed. The project demonstrates basic JavaScript concepts such as arrays, functions, DOM manipulation, and event handling.
+
 <!DOCTYPE html>
 <html>
 <head>
